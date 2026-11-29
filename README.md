@@ -4,7 +4,7 @@ A curated list of **vendor-verified** deals for OSINT practitioners: investigati
 
 Curated by [Dutch OSINT Guy](https://dutchosintguy.com/blog) ([@dutch_osintguy](https://x.com/dutch_osintguy)). Every offer below was checked on the vendor’s own page or official account. There are **no affiliate links**. Prices, codes and end dates are taken from those official sources; any sale price calculated from a list price is marked **computed**. Always confirm the final amount and the renewal price at checkout.
 
-**Last updated:** 29 November 2026, 09:40 Europe/Amsterdam (CET) — added OSINTverse, DarkWebSonar, PhishStats, 13Cubed and DeleteMe.
+**Last updated:** 29 November 2026, 19:00 Europe/Amsterdam (CET) — added Hex-Rays IDA.
 
 **Calendar:** Black Friday is Friday 27 November 2026. Cyber Monday is Monday 30 November 2026.
 
@@ -66,6 +66,7 @@ Curated by [Dutch OSINT Guy](https://dutchosintguy.com/blog) ([@dutch_osintguy](
 | [OSINTverse](https://osintverse.com/pricing) | **10% off every credit top-up**; the wallet is credited the full amount, on as many top-ups as you like. Pay-per-lookup (published per-lookup prices from $0.01; $10 minimum top-up; credits never expire; unused balance refundable within 7 days) | `BLACKFRIDAY10` | **30 Nov 2026, 23:59 UTC** (1 Dec 00:59 CET) | One wallet for several breach, identity and domain sources (e.g. Hunter.io, DeHashed, OSINT Industries) without seats or a subscription |
 | [DarkWebSonar](https://darkwebsonar.io/pricing) | Vendor pricing-page banner: go yearly and get **3 months free**. List prices not captured, so no computed price | `CYBERSALE26` | **1 Dec 2026** (time not stated by the vendor) | Dark-web monitoring and threat-intelligence service for exposure checks |
 | [PhishStats](https://phishstats.info/blackfriday) | **30% off Enterprise for the first year: $69.30 ← $99/yr** (as stated). New Enterprise subscriptions only; renews at $99/yr. Includes 10,000 API requests/day, 3 API keys, monitoring rules and the full historical database download (since 2009) | `BF2026` | **1 Dec 2026** (time not stated) | Phishing-URL and domain intelligence for infrastructure pivots and brand monitoring |
+| [Hex-Rays IDA Pro / IDA Home — Cyber Week 2026](https://hex-rays.com/cyber-week-2026) | Vendor page: up to **50% off IDA Pro and IDA Home** for individuals (new or returning customers, or IDA Free upgrades; webshop only, no renewals, KYC check); **30% off for new corporate customers** (via sales@hex-rays.com). List prices not captured, so no computed price | `CYBER30` (companies; individuals’ discount applies in the webshop per the vendor page) | **6 Dec 2026, 23:59 CET** | Reverse engineering and malware analysis, adjacent to threat-intel work (lower OSINT relevance) |
 
 ## Courses and training
 
