@@ -4,7 +4,7 @@ A curated list of **vendor-verified** deals for OSINT practitioners: investigati
 
 Curated by [Dutch OSINT Guy](https://dutchosintguy.com/blog) ([@dutch_osintguy](https://x.com/dutch_osintguy)). Every offer below was checked on the vendor’s own page or official account. There are **no affiliate links**. Prices, codes and end dates are taken from those official sources; any sale price calculated from a list price is marked **computed**. Always confirm the final amount and the renewal price at checkout.
 
-**Last updated:** 28 November 2026, 09:15 Europe/Amsterdam (CET) — added hide.me and OffSec Learn One.
+**Last updated:** 29 November 2026, 09:40 Europe/Amsterdam (CET) — added OSINTverse, DarkWebSonar, PhishStats, 13Cubed and DeleteMe.
 
 **Calendar:** Black Friday is Friday 27 November 2026. Cyber Monday is Monday 30 November 2026.
 
@@ -63,6 +63,9 @@ Curated by [Dutch OSINT Guy](https://dutchosintguy.com/blog) ([@dutch_osintguy](
 | [AdverseMonitor](https://adversemonitor.com/black-friday) | **40%–60% off the first year** of any yearly plan (new customers, yearly billing only). Analyst **$234/yr ← $390** (40%); MSSP Starter $645 ← $1,290 (50%); MSSP Pro $1,396 ← $3,490 (60%); MSSP Scale $3,995 ← $7,990 (50%). Renews at the standard yearly price | Auto | **1 Jan 2027, 23:59:59 UTC** (2 Jan 00:59 CET) | Monitors ransomware leak sites, breach listings and Telegram/Tor/open-web claims for watched domains and keywords |
 | [Vulnsy](https://www.vulnsy.com/) | **50% off the first 6 months** on monthly plans: Solo $31 → **$15.50/mo**, Team $99 → **$49.50/mo**, Business $249 → **$124.50/mo**, then list price. 14-day free trial | `BLACKFRIDAY` | **31 Dec 2026** | Pentest and vulnerability report generator — lower OSINT relevance; useful if you deliver formal recon reports |
 | [Passware Kit Ultimate](https://www.passware.com/) | **20% off** Passware Kit Ultimate — new licenses, renewals and upgrades (PKU, PKU Air-Gapped, Upgrade to PKU). List price not shown on the banner, so no computed price | `BFCM2026` | **7 Dec 2026** | Password recovery and decryption for seized or evidence devices — forensics-adjacent, lower OSINT relevance |
+| [OSINTverse](https://osintverse.com/pricing) | **10% off every credit top-up**; the wallet is credited the full amount, on as many top-ups as you like. Pay-per-lookup (published per-lookup prices from $0.01; $10 minimum top-up; credits never expire; unused balance refundable within 7 days) | `BLACKFRIDAY10` | **30 Nov 2026, 23:59 UTC** (1 Dec 00:59 CET) | One wallet for several breach, identity and domain sources (e.g. Hunter.io, DeHashed, OSINT Industries) without seats or a subscription |
+| [DarkWebSonar](https://darkwebsonar.io/pricing) | Vendor pricing-page banner: go yearly and get **3 months free**. List prices not captured, so no computed price | `CYBERSALE26` | **1 Dec 2026** (time not stated by the vendor) | Dark-web monitoring and threat-intelligence service for exposure checks |
+| [PhishStats](https://phishstats.info/blackfriday) | **30% off Enterprise for the first year: $69.30 ← $99/yr** (as stated). New Enterprise subscriptions only; renews at $99/yr. Includes 10,000 API requests/day, 3 API keys, monitoring rules and the full historical database download (since 2009) | `BF2026` | **1 Dec 2026** (time not stated) | Phishing-URL and domain intelligence for infrastructure pivots and brand monitoring |
 
 ## Courses and training
 
@@ -107,6 +110,7 @@ Curated by [Dutch OSINT Guy](https://dutchosintguy.com/blog) ([@dutch_osintguy](
 | [Hack The Box](https://x.com/hackthebox_eu/status/2125606705954177495) | Not a paid discount: **over 50 Tier 0 Academy modules are free**, and new accounts get **200 Cubes**. The vendor’s `/black-friday` URL was 404 at the last check | — | No end stated for the free Tier 0 offer | Free Academy foundations for the team |
 | [Ciberpatrulla — OSINT Revolution (ES)](https://ciberpatrulla.com/puerta-abierta/) | Spanish-language OSINT method course. Black Friday enrolment window: **€39/month**, locked for as long as you stay, no annual commitment. After the window new members can only join on the **€487/year** plan. This is a price lock, not a percentage discount | — | **30 Nov 2026, 23:59 Madrid (CET)** | Method course from tasking to an explainable report, with monthly live sessions |
 | [OffSec Learn One](https://www.offsec.com/pricing/) | Vendor pricing page: Learn One **$2,749 → $2,199/year** (20% off; one 200/300-level course, labs, two exam attempts) and Course + Cert Bundle **$1,749 → $1,499** one-time (90 days of access, one exam attempt) | Auto at checkout | Not stated on the pricing page | Offensive-security and threat-hunting certification paths for recon and web skills that pair with OSINT-led targeting |
+| [13Cubed](https://training.13cubed.com/) | **$100 off** all full courses and bundles (vendor banner: “Save $100 with code BLACKFRIDAY2026 through November 30!”). The vendor’s 22 Nov post excludes the Architecting the Hunt mini course. List prices on the site start at $795 (Windows Endpoints / Memory) | `BLACKFRIDAY2026` | **30 Nov 2026** (time not stated) | Digital-forensics training (Windows, Linux, macOS); adjacent to OSINT evidence handling |
 
 ## Books
 
@@ -149,6 +153,7 @@ Curated by [Dutch OSINT Guy](https://dutchosintguy.com/blog) ([@dutch_osintguy](
 | [NodeMaven proxies](https://nodemaven.com/black-friday/) | Code `BF26` to get **2x ISP proxies** (select 5+ proxies; first ISP order). Black Friday lottery: buy residential, mobile or ISP proxies **13–30 Nov** for tickets (1 ticket per $30 spent; 20 prizes). Custom plans excluded | `BF26` (ISP 2x) | Lottery **30 Nov 2026**; `BF26` end not stated | Residential, mobile and static ISP proxies for geo-local collection and stable sock-puppet identities — use within platform terms and your legal framework |
 | [SimplySim — Black Friday eSIM](https://simplysim.co.uk/) | **15% off any eSIM**, any plan and destination | `BLACK15` | **29 Nov 2026, 23:59 UK time** | Data-only travel eSIM for field work or to keep research devices apart from your own number (check the provider's ID rules) |
 | [hide.me Premium](https://hide.me/en/) | Vendor homepage shows “Black Friday Blowout +6 Extra months”: **$2.33/mo** billed **$69.99 every 30 months** (monthly plan $11.99). Confirm the renewal price at checkout | Auto (sale prices on the site) | Not stated | Zero-logs VPN for separating investigation traffic from your own |
+| [DeleteMe](https://joindeleteme.com/deals/black-friday/) | Vendor page: “**Save 30% on All Privacy Protection Plans**”, valid for new members on USA consumer plans only. Per-plan prices did not render when checked, so none are quoted | Not shown on the vendor page (third-party coupon sites report `BFCM2026`, **unverified**) | Not stated on the vendor page | Removes your own listings from data brokers and people-search sites; reduces your exposure before and after investigations |
 
 ## Hardware
 
