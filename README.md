@@ -4,7 +4,7 @@ A curated list of **vendor-verified** deals for OSINT practitioners: investigati
 
 Curated by [Dutch OSINT Guy](https://dutchosintguy.com/blog) ([@dutch_osintguy](https://x.com/dutch_osintguy)). Every offer below was checked on the vendor’s own page or official account. There are **no affiliate links**. Prices, codes and end dates are taken from those official sources; any sale price calculated from a list price is marked **computed**. Always confirm the final amount and the renewal price at checkout.
 
-**Last updated:** 29 November 2026, 19:00 Europe/Amsterdam (CET) — added Hex-Rays IDA.
+**Last updated:** 30 November 2026, 19:00 Europe/Amsterdam (CET) — added Keeper.
 
 **Calendar:** Black Friday is Friday 27 November 2026. Cyber Monday is Monday 30 November 2026.
 
@@ -155,6 +155,7 @@ Curated by [Dutch OSINT Guy](https://dutchosintguy.com/blog) ([@dutch_osintguy](
 | [SimplySim — Black Friday eSIM](https://simplysim.co.uk/) | **15% off any eSIM**, any plan and destination | `BLACK15` | **29 Nov 2026, 23:59 UK time** | Data-only travel eSIM for field work or to keep research devices apart from your own number (check the provider's ID rules) |
 | [hide.me Premium](https://hide.me/en/) | Vendor homepage shows “Black Friday Blowout +6 Extra months”: **$2.33/mo** billed **$69.99 every 30 months** (monthly plan $11.99). Confirm the renewal price at checkout | Auto (sale prices on the site) | Not stated | Zero-logs VPN for separating investigation traffic from your own |
 | [DeleteMe](https://joindeleteme.com/deals/black-friday/) | Vendor page: “**Save 30% on All Privacy Protection Plans**”, valid for new members on USA consumer plans only. Per-plan prices did not render when checked, so none are quoted | Not shown on the vendor page (third-party coupon sites report `BFCM2026`, **unverified**) | Not stated on the vendor page | Removes your own listings from data brokers and people-search sites; reduces your exposure before and after investigations |
+| [Keeper — Cyber Week Sale](https://www.keepersecurity.com/affiliate/cyber-week-sale/) | **60% off Personal and Family plans** and **30% off Business Starter** (5+ users); first year, new customers, new 1-year plans. Prices are shown at checkout | Applied via the sale page | **5 Dec 2026** (stated on the official promo image; time not stated) | Password manager with breach alerts; keeps case and persona credentials in separate vaults |
 
 ## Hardware
 
